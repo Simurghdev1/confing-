@@ -2,3 +2,4 @@ vless://50414e45-4c5f-5a45-5553-839ba24368fd@72zygzeiunas.wallweby0xefn.workers.
 aether://162.159.198.2:443?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun#masque ipv4
 aether://162.159.198.2:500?protocol=masque&scan=turbo&noize=firewall&ip=v4&transport=h3&sni=gronk.com&psiphon=chain&psiphon_mode=auto&region=DE#masque over psiphon DE
 aether://162.159.199.2:500?protocol=masque&scan=balanced&ip=both&transport=h2#masque
+vless://18a92a61-e189-4d62-84f4-478befecc30a@chatgpt.com:2087?path=%2Feducation&security=tls&dialMode=Decoy222.auto.chatgpt.com&alpn=http%2F1.1&encryption=mlkem768x25519plus.native.0rtt.aL6-Qg7irH5q2V9c2sY22NiyZla5KDZAYLO8JsbX5ho&insecure=0&host=gr.connecso.dpdns.org&fp=unsafe&type=ws&allowInsecure=0&sni=gr.connecso.dpdns.org#Connecso%20Public%20%F0%9F%87%B3%F0%9F%87%B1%20Amsterdam%2C%20Netherlands
