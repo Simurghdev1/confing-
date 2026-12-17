@@ -7,3 +7,4 @@ aether://162.159.199.2:4443?protocol=masque&scan=ironclad&ip=both&transport=h3&s
 aether://162.159.199.1:8443?protocol=masque&scan=ironclad&ip=both&transport=h3&sni=www.shad.ir&opener=stun#Aether%20%28wifi2%29
 aether://162.159.198.1:500?protocol=masque&scan=ironclad&ip=both&transport=h3&sni=www.varzesh3.ir&opener=stun#Aether%20%28wifi3%29
 vless://50414e45-4c5f-5a45-5553-839ba24368fd@188.114.99.0:443?path=%2Fstream%2FPANEL_ZEUS%2F839ba24368fd&security=tls&dialMode=Decoy222.auto.chatgpt.com&encryption=none&insecure=0&host=72zygzeiunas.wallweby0xefn.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=72zygzeiunas.wallweby0xefn.workers.dev#ZEUS
+vless://Telegram--CONFIG7X--CONFIG7X--@ir2.config7x.new.tg:28308?security=none&encryption=mlkem768x25519plus.native.0rtt.LgO5EJW3RYsKUBR45nrudHZJ1K7dcuVfZ_x6JGbFVBI&headerType=none&type=tcp#none-test-%40config7x
